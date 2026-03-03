@@ -1,0 +1,9 @@
+# No third-party packages required.
+# finance_calculator.py uses only Python standard library modules.
+# type_conversion_matrix.py uses only Python standard library modules.
+
+# Python version requirement
+# python>=3.10
+
+# Dev tools (install manually in your venv)
+# pip install pylint black

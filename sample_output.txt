@@ -1,0 +1,38 @@
+╔══════════════════════════════════════════╗
+║    PERSONAL FINANCE CALCULATOR           ║
+║    IIT Gandhinagar · AI-ML PG Diploma    ║
+╚══════════════════════════════════════════╝
+
+Mode:
+  1 — Single employee report
+  2 — Compare two employees
+Choice (1/2): 1
+
+Enter employee details:
+  Employee name         : Priya Sharma
+  Annual salary (₹)    : 1200000
+  Tax bracket (%)      : 30
+  Monthly rent (₹)     : 25000
+  Savings goal (%)     : 20
+
+══════════════════════════════════════════════════
+              EMPLOYEE FINANCIAL SUMMARY
+══════════════════════════════════════════════════
+  Employee             : Priya Sharma
+  Annual Salary        : ₹12,00,000.00
+──────────────────────────────────────────────────
+  Monthly Breakdown:
+  Gross Salary         : ₹1,00,000.00
+  Tax (30.0%)          : ₹30,000.00
+  Net Salary           : ₹70,000.00
+  Rent                 : ₹25,000.00 (35.7% of net)
+  Savings (20.0%)      : ₹14,000.00
+  Disposable           : ₹31,000.00
+──────────────────────────────────────────────────
+  Annual Projection:
+  Total Tax            : ₹3,60,000.00
+  Total Savings        : ₹1,68,000.00
+  Total Rent           : ₹3,00,000.00
+──────────────────────────────────────────────────
+  Financial Health     : 60/100 — Good
+══════════════════════════════════════════════════
